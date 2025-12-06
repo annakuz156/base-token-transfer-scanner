@@ -1,0 +1,3 @@
+web3==6.11.1
+pandas==2.2.1
+sqlite-utils==3.36
